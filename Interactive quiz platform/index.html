@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Quiz Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Interactive Quiz Platform</h1>
+        <p>Test your knowledge and learn!</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Start Screen -->
+
+        <div id="start-screen" class="box">
+            <h2>Welcome to the Quiz</h2>
+
+            <input type="text"
+                   id="username"
+                   placeholder="Enter your name">
+
+            <button onclick="startQuiz()">
+                Start Quiz
+            </button>
+
+            <button onclick="showDocumentation()">
+                View Documentation
+            </button>
+        </div>
+
+        <!-- Quiz Screen -->
+
+        <div id="quiz-screen" class="box hidden">
+
+            <div class="quiz-header">
+                <span id="question-number"></span>
+                <span id="timer">Time: 60s</span>
+            </div>
+
+            <div class="progress">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h2 id="question"></h2>
+
+            <div id="options"></div>
+
+            <button onclick="nextQuestion()">
+                Next Question
+            </button>
+
+            <button onclick="quitQuiz()">
+                Quit Quiz
+            </button>
+
+        </div>
+
+        <!-- Result Screen -->
+
+        <div id="result-screen" class="box hidden">
+
+            <h2>Quiz Completed!</h2>
+
+            <h3 id="result-name"></h3>
+
+            <p id="score"></p>
+
+            <p id="percentage"></p>
+
+            <p id="feedback"></p>
+
+            <button onclick="restartQuiz()">
+                Try Again
+            </button>
+
+            <button onclick="showDocumentation()">
+                View Documentation
+            </button>
+
+        </div>
+
+        <!-- Documentation Screen -->
+
+        <div id="documentation-screen"
+             class="box documentation hidden">
+
+            <h2>Project Documentation</h2>
+
+            <iframe
+                src="documentation.pdf"
+                title="Project Documentation">
+            </iframe>
+
+            <br>
+
+            <a href="documentation.pdf"
+               target="_blank">
+                Open Documentation PDF
+            </a>
+
+            <button onclick="goHome()">
+                Back to Home
+            </button>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Interactive Quiz Platform | Mini Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
